@@ -7,8 +7,8 @@
 <meta name="description" content="AI-креатор: фото, инфографика и видео для маркетплейсов и брендов, своя AI-модель, AI-персонаж в Reels с роликом на 100 000+ просмотров. Портфолио Полины Глуховой.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Полина Глухова — AI-креатор">
-<meta property="og:description" content="Фото, инфографика и видео для карточек WB по одному фото товара. AI-персонаж в Reels: ролик на 100 000+ просмотров.">
-<meta property="og:image" content="https://polyan-s.github.io/img/og.jpg">
+<meta property="og:description" content="Фото, инфографика и видео для маркетплейсов и брендов. Свои AI-модели, AI-персонаж в Reels: ролик на 100 000+ просмотров.">
+<meta property="og:image" content="https://polyan-s.github.io/img/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://polyan-s.github.io/">
@@ -110,6 +110,12 @@ main figure img{cursor:zoom-in}
 .lb .pv{left:4px;top:50%;transform:translateY(-50%)}
 .lb .nx{right:4px;top:50%;transform:translateY(-50%)}
 .lb .ct{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);left:0;right:0;text-align:center;font-size:12px;letter-spacing:.12em;color:var(--muted)}
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.model{display:grid;gap:8px;align-content:start}
+.model .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.model .pics img{aspect-ratio:3/4;object-fit:cover}
+.model b{font-weight:500;font-size:16px;margin-top:4px}
+.model span{color:var(--muted);font-size:14px;line-height:1.5}
 .sasha-av{width:64px;height:64px;border-radius:50%;object-fit:cover}
 .links{display:grid;gap:10px;max-width:640px}
 .links a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -146,6 +152,7 @@ main figure img{cursor:zoom-in}
   .grid,.grid.g3,.grid.g5{grid-template-columns:repeat(2,minmax(0,1fr))}
   .vblock{grid-template-columns:1fr}
   .doc{grid-template-columns:1fr}
+  .models{grid-template-columns:1fr;gap:26px}
   .doc-img{max-width:220px}
   .vblock figure{max-width:300px}
   .row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
@@ -171,12 +178,11 @@ main figure img{cursor:zoom-in}
     <p class="role">AI-креатор: фото, инфографика, видео, AI-модели и персонажи</p>
   </div>
   <nav class="menu" aria-label="Разделы">
-    <a href="#polo">Платье-поло</a>
     <a href="#geltek">Крем-сыворотка</a>
-    <a href="#cream">Крем</a>
     <a href="#corset">Корсет</a>
     <a href="#men">Мужской джемпер</a>
     <a href="#sasha">AI-персонаж</a>
+    <a href="#models">AI-модели</a>
     <a href="#about">Услуги</a>
   </nav>
   <div class="foot">
@@ -194,13 +200,13 @@ main figure img{cursor:zoom-in}
     <p>Почти 3 года делала инфографику для маркетплейсов и вела свой магазин на WB и Ozon — знаю, какая карточка продаёт. Могу собрать карточку целиком, от съёмки до видео, или сделать только то, что нужно.</p>
     <ul class="stats">
       <li><b>100 000+</b><span>просмотров у ролика AI-персонажа</span></li>
-      <li><b>6 кейсов</b><span>одежда, косметика, AI-блогер</span></li>
-      <li><b>фото · инфо · видео</b><span>вся карточка из одного фото товара</span></li>
+      <li><b>3 AI-модели</b><span>одно лицо во всех кадрах</span></li>
+      <li><b>1 день</b><span>на серию фото для карточки</span></li>
     </ul>
     <div class="ba m-only">
-      <figure><img src="img/polo_src.jpg" alt="Было: фото селлера" loading="eager"><figcaption class="cap">Было</figcaption></figure>
+      <figure><img src="img/kr_src.jpg" alt="Было: корсет на вешалке" loading="eager"><figcaption class="cap">Было</figcaption></figure>
       <span class="arrow">→</span>
-      <figure><img src="img/polo_1.jpg" alt="Стало: студийная съёмка" loading="eager"><figcaption class="cap">Стало</figcaption></figure>
+      <figure><img src="img/kr_1.jpg" alt="Стало: съёмка на AI-модели" loading="eager"><figcaption class="cap">Стало</figcaption></figure>
     </div>
     <a class="tg" href="https://t.me/poolina_g">Написать в Telegram →</a>
   </header>
@@ -208,67 +214,18 @@ main figure img{cursor:zoom-in}
   <section id="best" aria-label="Лучшее">
     <span class="num">Лучшее</span>
     <div class="best">
-      <figure class="r34"><img src="img/polo_4.jpg" alt="Платье-поло: модель сидя на стуле" loading="eager"><figcaption class="cap">Фото · платье</figcaption></figure>
       <figure class="r34"><img src="img/gt_2.jpg" alt="Крем-сыворотка: модель держит флакон у лица" loading="eager"><figcaption class="cap">Фото · косметика</figcaption></figure>
+      <figure class="r34"><img src="img/kr_1.jpg" alt="Корсет на AI-модели" loading="eager"><figcaption class="cap">Фото · одежда</figcaption></figure>
       <figure class="r34"><img src="img/mn_1.jpg" alt="Мужской джемпер: модель в полный рост" loading="eager"><figcaption class="cap">Фото · джемпер</figcaption></figure>
-      <figure class="r34"><video src="vid/polo_card.mp4" poster="img/poster_polo_card.jpg" controls muted loop playsinline preload="none"></video><figcaption class="cap">Видео для карточки WB</figcaption></figure>
+      <figure class="r34"><img src="img/gt_info3.jpg" alt="Инфографика: слайд с результатом" loading="eager"><figcaption class="cap">Инфографика · косметика</figcaption></figure>
       <figure class="r9"><video src="vid/sasha_vlog_uvolili.mp4" poster="img/poster_sasha_vlog_uvolili.jpg" controls muted loop playsinline preload="none"></video><figcaption class="cap">Reels · 100 000+ просмотров</figcaption></figure>
-    </div>
-  </section>
-
-  <section id="polo">
-    <div class="head">
-      <div class="txt">
-        <span class="num">01 — Одежда · фото, инфографика, видео</span>
-        <h2>Платье-поло: из одного фото селлера — студийная съёмка</h2>
-        <dl class="facts">
-          <dt>Задача</dt><dd>Из одного фото селлера собрать всю карточку: съёмку, обложки, инфографику и видео.</dd>
-          <dt>Сделала</dt><dd>7 кадров с одной моделью в одной локации: главный, сидя, в движении, лицо, детали, обувь, раскладка. 4 обложки для A/B-теста, 4 слайда, видео на 8 секунд. Цвет, рубчик, воротник и пуговицы как у товара.</dd>
-          <dt>Срок</dt><dd>Серия фото — 1 день</dd>
-          <dt>Инструменты</dt><dd>Higgsfield: Nano Banana Pro, GPT Image 2.5, Kling 3.0</dd>
-        </dl>
-      </div>
-      <figure class="src">
-        <img src="img/polo_src.jpg" alt="Исходное фото селлера: красное платье-поло в рубчик" loading="eager">
-        <figcaption class="cap">Было: фото селлера</figcaption>
-      </figure>
-    </div>
-    <div class="grid g5">
-      <figure class="big"><img src="img/polo_1.jpg" alt="Главный кадр: модель в красном платье-поло на оливковом фоне" loading="eager"></figure>
-      <figure><img src="img/polo_5.jpg" alt="Портрет крупно, воротник" loading="lazy"></figure>
-      <figure><img src="img/polo_4.jpg" alt="Сидя на стуле" loading="lazy"></figure>
-      <figure><img src="img/polo_6.jpg" alt="В движении" loading="lazy"></figure>
-      <figure><img src="img/polo_7.jpg" alt="Низ платья и ботильоны" loading="lazy"></figure>
-      <figure><img src="img/polo_8.jpg" alt="Воротник и пуговицы крупно" loading="lazy"></figure>
-      <figure><img src="img/polo_9.jpg" alt="Раскладка платья на белом" loading="lazy"></figure>
-    </div>
-    <span class="num sub">Главное фото · A/B-тест</span>
-    <div class="row" style="--n:4">
-      <figure><img src="img/polo_1.jpg" alt="Вариант A: студия, полный рост" loading="lazy"><figcaption class="cap">A — студия, полный рост</figcaption></figure>
-      <figure><img src="img/polo_6.jpg" alt="Вариант B: в движении" loading="lazy"><figcaption class="cap">B — в движении</figcaption></figure>
-      <figure><img src="img/polo_4.jpg" alt="Вариант C: сидя" loading="lazy"><figcaption class="cap">C — живая поза сидя</figcaption></figure>
-      <figure><img src="img/polo_5.jpg" alt="Вариант D: крупный план" loading="lazy"><figcaption class="cap">D — крупно лицо и ворот</figcaption></figure>
-    </div>
-    <p class="cap">Четыре гипотезы для обложки: вещь и модель одни, меняется только подача. Победителя выбирают по CTR в рекламном кабинете WB.</p>
-    <span class="num sub">Инфографика</span>
-    <div class="row" style="--n:4">
-      <figure><img src="img/polo_info1.jpg" alt="Слайд 1: обложка" loading="lazy"><figcaption class="q"><b>Что это?</b> Платье-поло, размеры 42–50</figcaption></figure>
-      <figure><img src="img/polo_info2.jpg" alt="Слайд 2: детали" loading="lazy"><figcaption class="q"><b>Хорошо ли сшито?</b> Воротник, планка, рубчик крупно</figcaption></figure>
-      <figure><img src="img/polo_info3.jpg" alt="Слайд 3: состав и уход" loading="lazy"><figcaption class="q"><b>Из чего?</b> Состав и уход</figcaption></figure>
-      <figure><img src="img/polo_info4.jpg" alt="Слайд 4: размеры" loading="lazy"><figcaption class="q"><b>Какой размер?</b> Таблица размеров</figcaption></figure>
-    </div>
-    <p class="cap">Состав, размеры и свойства на слайдах условные: в реальной карточке берутся из паспорта товара.</p>
-    <span class="num sub">Видео для карточки</span>
-    <div class="vblock">
-      <figure><video src="vid/polo_card.mp4" poster="img/poster_polo_card.jpg" controls muted loop playsinline preload="none"></video></figure>
-      <p>8 секунд по образцу видео бренда на WB: общий план, воротник с переходом к лицу, средний план, поворот головы, трикотаж крупно, разворот спиной. Каждый план оживлён из кадра этой же съёмки, поэтому модель и платье совпадают с фото. Работает без звука: платье видно целиком с первой секунды.</p>
     </div>
   </section>
 
   <section id="geltek">
     <div class="head">
       <div class="txt">
-        <span class="num">02 — Косметика · карточка целиком</span>
+        <span class="num">01 — Косметика · карточка целиком</span>
         <h2>Крем-сыворотка с ретинолом: карточка из 8 слайдов с AI-моделью</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Показать, как может выглядеть карточка крема с ретинолом, если вместо белого каталога сделать бьюти-съёмку с моделью и ответить на вопросы покупателя по порядку.</dd>
@@ -304,45 +261,11 @@ main figure img{cursor:zoom-in}
     <p class="cap">Один слайд — один вопрос покупателя. Каждый тезис встречается один раз, текст тёмный и крупный, чтобы читался с телефона.</p>
   </section>
 
-  <section id="cream">
-    <div class="head">
-      <div class="txt">
-        <span class="num">03 — Косметика · фото и инфографика</span>
-        <h2>Крем Orjena: из фото продавца — съёмка в ванной</h2>
-        <dl class="facts">
-          <dt>Задача</dt><dd>Из фото продавца на сером фоне сделать бьюти-съёмку и инфографику.</dd>
-          <dt>Сделала</dt><dd>6 кадров в одной ванной при одном свете: баночка на травертине, текстура, модель с кремом. Этикетка перенесена один в один. 4 слайда.</dd>
-          <dt>Срок</dt><dd>Серия фото — 1 день</dd>
-          <dt>Инструменты</dt><dd>Higgsfield: Nano Banana Pro, GPT Image 2.5</dd>
-        </dl>
-      </div>
-      <figure class="src">
-        <img src="img/cr_src.jpg" alt="Исходное фото продавца: баночка крема Orjena на сером фоне" loading="lazy">
-        <figcaption class="cap">Было: фото продавца</figcaption>
-      </figure>
-    </div>
-    <div class="grid g3">
-      <figure><img src="img/cr_1.jpg" alt="Баночка крема на травертине" loading="lazy"></figure>
-      <figure><img src="img/cr_3.jpg" alt="Модель держит баночку у лица" loading="lazy"></figure>
-      <figure><img src="img/cr_4.jpg" alt="Модель наносит крем на скулу" loading="lazy"></figure>
-      <figure><img src="img/cr_6.jpg" alt="Мазок текстуры на камне" loading="lazy"></figure>
-      <figure><img src="img/cr_8.jpg" alt="Баночка в руках" loading="lazy"></figure>
-      <figure><img src="img/cr_7.jpg" alt="Лицо крупно" loading="lazy"></figure>
-    </div>
-    <span class="num sub">Инфографика</span>
-    <div class="row" style="--n:4">
-      <figure><img src="img/cr_info1.jpg" alt="Крем, слайд 1: обложка" loading="lazy"><figcaption class="q"><b>Что даёт?</b> Сияние и увлажнение, 50 мл</figcaption></figure>
-      <figure><img src="img/cr_info2.jpg" alt="Крем, слайд 2: текстура" loading="lazy"><figcaption class="q"><b>Не липкий?</b> Лёгкая тающая текстура</figcaption></figure>
-      <figure><img src="img/cr_info3.jpg" alt="Крем, слайд 3: как наносить" loading="lazy"><figcaption class="q"><b>Как наносить?</b> Три шага утром и вечером</figcaption></figure>
-      <figure><img src="img/cr_info4.jpg" alt="Крем, слайд 4: результат" loading="lazy"><figcaption class="q"><b>Какой результат?</b> Сияние без блеска</figcaption></figure>
-    </div>
-    <p class="cap">Состав, размеры и свойства на слайдах условные: в реальной карточке берутся из паспорта товара.</p>
-  </section>
 
   <section id="corset">
     <div class="head">
       <div class="txt">
-        <span class="num">04 — Одежда · своя AI-модель и карточка</span>
+        <span class="num">02 — Одежда · своя AI-модель и карточка</span>
         <h2>Атласный корсет: карточка WB на моей AI-модели</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Из фото корсета на вешалке собрать карточку: съёмку на модели, обложки для теста и инфографику.</dd>
@@ -380,13 +303,14 @@ main figure img{cursor:zoom-in}
       <figure><img src="img/kr_info5.jpg" alt="Слайд: ткань" loading="lazy"><figcaption class="q"><b>Из чего?</b> Атлас со стрейчем</figcaption></figure>
       <figure><img src="img/kr_info6.jpg" alt="Слайд: с чем носить" loading="lazy"><figcaption class="q"><b>С чем носить?</b> Три образа</figcaption></figure>
     </div>
-    <p class="cap">На слайде с деталями плашки уходят за модель — товар остаётся главным. Состав и размеры условные: в реальной карточке берутся из паспорта товара.</p>
+    <p class="cap">На слайде с деталями плашки уходят за модель — товар остаётся главным.</p>
   </section>
+
 
   <section id="men">
     <div class="head">
       <div class="txt">
-        <span class="num">05 — Мужская одежда · фото и инфографика</span>
+        <span class="num">03 — Мужская одежда · фото и инфографика</span>
         <h2>Джемпер-поло: из раскладки продавца — съёмка с моделью</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Из раскладки продавца на белом сделать съёмку с моделью и инфографику.</dd>
@@ -415,13 +339,12 @@ main figure img{cursor:zoom-in}
       <figure><img src="img/mn_info3.jpg" alt="Джемпер, слайд 3: посадка" loading="lazy"><figcaption class="q"><b>Как сидит?</b> Свободная посадка</figcaption></figure>
       <figure><img src="img/mn_info4.jpg" alt="Джемпер, слайд 4: состав и уход" loading="lazy"><figcaption class="q"><b>Из чего?</b> Состав и уход</figcaption></figure>
     </div>
-    <p class="cap">Состав, размеры и свойства на слайдах условные: в реальной карточке берутся из паспорта товара.</p>
   </section>
 
   <section id="sasha">
     <div class="head">
       <div class="txt">
-        <span class="num">06 — AI-персонаж · Reels</span>
+        <span class="num">04 — AI-персонаж · Reels</span>
         <h2>Саша: AI-блогер, которая переехала из Москвы на конюшню</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Запустить AI-блогера в Instagram с нуля и набрать просмотры без рекламы.</dd>
@@ -442,10 +365,34 @@ main figure img{cursor:zoom-in}
     </div>
   </section>
 
+  <section id="models">
+    <div class="head">
+      <div class="txt">
+        <span class="num">05 — Мои AI-модели</span>
+        <h2>Одно лицо во всех кадрах — модель можно закрепить за брендом</h2>
+        <p>Каждую модель держу по эталону лица: в любой съёмке, позе и свете это один и тот же человек. Модель может стать лицом бренда — в карточках, на сайте и в соцсетях.</p>
+      </div>
+    </div>
+    <div class="models">
+      <div class="model">
+        <div class="pics"><figure><img src="img/md_nina_1.jpg" alt="Нина: эталон лица" loading="lazy"></figure><figure><img src="img/md_nina_2.jpg" alt="Нина в съёмке косметики" loading="lazy"></figure><figure><img src="img/md_nina_3.jpg" alt="Нина в съёмке одежды" loading="lazy"></figure></div>
+        <b>Нина</b><span>Натуральная внешность, веснушки. Косметика и одежда — снималась в кейсах крема-сыворотки и корсета.</span>
+      </div>
+      <div class="model">
+        <div class="pics"><figure><img src="img/md_vera_1.jpg" alt="Вера: эталон лица анфас" loading="lazy"></figure><figure><img src="img/md_vera_2.jpg" alt="Вера: три четверти" loading="lazy"></figure></div>
+        <b>Вера</b><span>Тёмное каре, графичные черты. Под одежду, аксессуары и минималистичные бренды.</span>
+      </div>
+      <div class="model">
+        <div class="pics"><figure><img src="img/md_sasha_1.jpg" alt="Саша: эталон лица" loading="lazy"></figure><figure><img src="img/md_sasha_2.jpg" alt="Саша в ролике с козой" loading="lazy"></figure><figure><img src="img/md_sasha_3.jpg" alt="Саша в ролике у печки" loading="lazy"></figure></div>
+        <b>Саша</b><span>AI-блогер с легендой и характером. Ведёт Reels, ролик на 100&nbsp;000+ просмотров.</span>
+      </div>
+    </div>
+  </section>
+
   <section id="about">
     <div class="head">
       <div class="txt">
-        <span class="num">07 — Услуги и как работаю</span>
+        <span class="num">06 — Услуги и как работаю</span>
         <h2>Что делаю</h2>
       </div>
     </div>
@@ -470,6 +417,7 @@ main figure img{cursor:zoom-in}
       <p>Seedream 5.5 · GPT Image 2.6 · Nano Banana Pro · Higgsfield · Kling 3.0 · Seedance · Photoshop · Figma</p>
       <p class="contacts">Telegram <a href="https://t.me/poolina_g">@poolina_g</a> · <a href="mailto:polya.glushko@gmail.com">polya.glushko@gmail.com</a> · <a href="portfolio.pdf" target="_blank" rel="noopener">портфолио в PDF</a></p>
       <p>Полина Глухова · Ижевск, удалённо · самозанятая. Готова сделать тестовое на вашем товаре.</p>
+      <p class="cap">В демо-кейсах состав, размеры и свойства на слайдах условные или взяты из открытой карточки бренда. В работе для заказчика — из паспорта товара.</p>
     </div>
   </section>
 
