@@ -60,6 +60,7 @@ section{display:grid;gap:26px;scroll-margin-top:32px}
 
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
 .grid img{aspect-ratio:3/4;object-fit:cover}
+.grid.r23 img{aspect-ratio:2/3}
 .grid .big{grid-column:span 2;grid-row:span 2}
 .grid .big img{height:100%}
 .row{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:var(--gap)}
@@ -101,6 +102,12 @@ video{aspect-ratio:9/16;object-fit:cover}
 .services li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}
 .services b{font-weight:500}
 .services span{color:var(--muted);font-size:14.5px}
+.packs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1160px}
+.packs div{display:grid;gap:6px;align-content:start;border:1px solid var(--line);padding:16px}
+.packs b{font-weight:500}
+.packs i{font-style:normal;font-size:22px;font-weight:600}
+.packs span{color:var(--muted);font-size:14px;line-height:1.45}
+.prices{max-width:900px;margin-top:4px;text-transform:none;letter-spacing:0;font-size:13.5px;line-height:1.5;color:var(--muted)}
 main figure img{cursor:zoom-in}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(255,255,255,.97);display:flex;align-items:center;justify-content:center;padding:48px 16px}
 .lb[hidden]{display:none}
@@ -132,7 +139,7 @@ main figure img{cursor:zoom-in}
 .q{font-size:12.5px;line-height:1.4;color:var(--muted)}
 .q b{font-weight:500;color:var(--fg)}
 #best{gap:14px;margin-top:-56px}
-.best{display:grid;grid-template-columns:12fr 12fr 12fr 12fr 9fr;gap:var(--gap);align-items:start;max-width:1100px}
+.best{display:grid;grid-template-columns:9fr 12fr 12fr 12fr 12fr 9fr;gap:var(--gap);align-items:start;max-width:1240px}
 .best .r34 img,.best .r34 video{aspect-ratio:3/4;object-fit:cover}
 
 @media (max-width:900px){
@@ -148,6 +155,7 @@ main figure img{cursor:zoom-in}
   .stats b{font-size:15px}
   .stats span{font-size:11.5px;line-height:1.35}
   .services li{grid-template-columns:1fr;gap:2px}
+  .packs{grid-template-columns:1fr}
   main{margin-left:0;padding:36px 16px 72px;gap:80px}
   .grid,.grid.g3,.grid.g5{grid-template-columns:repeat(2,minmax(0,1fr))}
   .vblock{grid-template-columns:1fr}
@@ -182,6 +190,10 @@ main figure img{cursor:zoom-in}
     <a href="#geltek">Крем-сыворотка</a>
     <a href="#corset">Корсет</a>
     <a href="#bag">Сумка</a>
+    <a href="#jeans">Джинсы</a>
+    <a href="#home">Ваза</a>
+    <a href="#video">Видео</a>
+    <a href="#fur">Шуба</a>
     <a href="#men">Мужской джемпер</a>
     <a href="#sasha">AI-персонаж</a>
     <a href="#models">AI-модели</a>
@@ -217,6 +229,7 @@ main figure img{cursor:zoom-in}
   <section id="best" aria-label="Лучшее">
     <span class="num">Лучшее</span>
     <div class="best">
+      <figure class="r9"><video src="vid/kov_4.mp4" poster="img/poster_kov_4.jpg" controls muted loop playsinline preload="none"></video><figcaption class="cap">Reels бренда · 400 000+</figcaption></figure>
       <figure class="r34"><img src="img/gt_2.jpg" alt="Крем-сыворотка: модель держит флакон у лица" loading="eager"><figcaption class="cap">Фото · косметика</figcaption></figure>
       <figure class="r34"><img src="img/mn_1.jpg" alt="Мужской джемпер: модель в полный рост" loading="eager"><figcaption class="cap">Фото · мужская одежда</figcaption></figure>
       <figure class="r34"><img src="img/bg_1.jpg?v=4" alt="Модель с сумкой-тоут" loading="eager"><figcaption class="cap">Фото · аксессуары</figcaption></figure>
@@ -367,10 +380,114 @@ main figure img{cursor:zoom-in}
     </div>
   </section>
 
+  <section id="jeans">
+    <div class="head">
+      <div class="txt">
+        <span class="num">05 — Женская одежда · нейрофотосессия</span>
+        <h2>Джинсы LINESIDE: серия из 8 кадров на модели Нине</h2>
+        <dl class="facts">
+          <dt>Задача</dt><dd>По фото джинсов с карточки WB сделать нейрофотосессию для карточки: посадка, фактура, детали.</dd>
+          <dt>Сделала</dt><dd>8 кадров в одной светлой студии на модели Нине: спереди, сзади, в движении, сидя, пояс, задние карманы, подворот, образ с пальто. Оттенок денима, потёртости на бёдрах и коленях, ширина штанин, высокая посадка и карманы сверены с фото товара во всех кадрах.</dd>
+          <dt>Срок</dt><dd>Серия — 1 день</dd>
+          <dt>Формат</dt><dd>Демо-кейс на реальном товаре с WB, не заказ бренда</dd>
+        </dl>
+      </div>
+      <figure class="src">
+        <img src="img/jn_src.jpg" alt="Исходное фото товара: джинсы на модели, кадр без лица" loading="lazy">
+        <figcaption class="cap">Товар: фото с карточки WB</figcaption>
+      </figure>
+    </div>
+    <div class="grid r23">
+      <figure><img src="img/jn_1.jpg" alt="Модель в джинсах в полный рост, рука в кармане" loading="lazy"></figure>
+      <figure><img src="img/jn_2.jpg" alt="Вид сзади: посадка и задние карманы" loading="lazy"></figure>
+      <figure><img src="img/jn_3.jpg" alt="Модель идёт, широкие штанины в движении" loading="lazy"></figure>
+      <figure><img src="img/jn_4.jpg" alt="Модель сидит на табурете" loading="lazy"></figure>
+      <figure><img src="img/jn_5.jpg" alt="Пояс, пуговица и передний карман крупно" loading="lazy"></figure>
+      <figure><img src="img/jn_6.jpg" alt="Задние карманы крупно" loading="lazy"></figure>
+      <figure><img src="img/jn_7.jpg" alt="Подворот над белыми кедами" loading="lazy"></figure>
+      <figure><img src="img/jn_8.jpg" alt="Образ с бежевым пальто у окна" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="home">
+    <div class="head">
+      <div class="txt">
+        <span class="num">06 — Товары для дома · интерьерная съёмка</span>
+        <h2>Ваза: из фото на белом фоне — 6 кадров в интерьере</h2>
+        <dl class="facts">
+          <dt>Задача</dt><dd>У продавца только предметка на белом фоне. Показать вазу в жизни: как она смотрится в комнате, с цветами и какого она размера.</dd>
+          <dt>Сделала</dt><dd>6 кадров в одном тёплом скандинавском стиле: обложка с сухоцветами, гостиная, спальня, кадр с руками, макро банта и глазури, кадр для понимания размера рядом с книгами. Форма, волнистое горлышко, шнур с бусиной и кисточкой — как у товара в каждом кадре.</dd>
+          <dt>Формат</dt><dd>Демо-кейс на реальном товаре с WB, не заказ бренда</dd>
+        </dl>
+      </div>
+      <figure class="src">
+        <img src="img/vs_src.jpg" alt="Исходное фото: белая ваза на белом фоне" loading="lazy">
+        <figcaption class="cap">Было: предметка продавца</figcaption>
+      </figure>
+    </div>
+    <div class="grid g3">
+      <figure><img src="img/vs_1.jpg" alt="Ваза с сухоцветами на комоде, солнечный свет" loading="lazy"></figure>
+      <figure><img src="img/vs_2.jpg" alt="Ваза с тюльпанами в гостиной на журнальном столике" loading="lazy"></figure>
+      <figure><img src="img/vs_3.jpg" alt="Ваза с эвкалиптом на прикроватной тумбе" loading="lazy"></figure>
+      <figure><img src="img/vs_4.jpg" alt="Руки собирают букет в вазе" loading="lazy"></figure>
+      <figure><img src="img/vs_5.jpg" alt="Бант, бусина и глазурь крупно" loading="lazy"></figure>
+      <figure><img src="img/vs_6.jpg" alt="Ваза на подоконнике рядом с книгами для понимания размера" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="head">
+      <div class="txt">
+        <span class="num">07 — Видео · сюжет, UGC и реклама</span>
+        <h2>Сюжетный скетч, UGC-примерка и рекламные креативы</h2>
+        <dl class="facts">
+          <dt>Скетч</dt><dd>15 секунд, две постоянные героини — Нина и Вера — и живые реплики на русском. Хук с первой секунды, быстрые склейки и поворот в финале: Вера сбрасывает плед, а на ней те же джинсы LINESIDE из кейса выше.</dd>
+          <dt>UGC</dt><dd>Примерка у зеркала «как на телефон»: 15 секунд, без голоса, история в титрах. Формат для Reels и отзывов.</dd>
+          <dt>Креативы</dt><dd>Один товар — крем-сыворотка GELTEK — и три ролика по 8 секунд с разными хуками в первые 2 секунды: проблема, текстура, «уход за 30 секунд». Готовы к A/B-тесту в рекламе.</dd>
+          <dt>Формат</dt><dd>Демо-работы, 9:16</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="row" style="--n:5;max-width:1200px">
+      <figure><video src="vid/dlg_jeans.mp4" poster="img/poster_dlg_jeans.jpg" controls muted loop playsinline preload="none"></video><figcaption class="q"><b>Скетч «Я уже свои купила».</b> Две героини, диалог, поворот в финале</figcaption></figure>
+      <figure><video src="vid/try_jeans.mp4" poster="img/poster_try_jeans.jpg" controls muted loop playsinline preload="none"></video><figcaption class="q"><b>UGC-примерка.</b> Селфи у зеркала, титры вместо голоса</figcaption></figure>
+      <figure><video src="vid/ad_gt_1.mp4" poster="img/poster_ad_gt_1.jpg" controls muted loop playsinline preload="none"></video><figcaption class="q"><b>Хук 1 — проблема.</b> «Кожа с утра выглядит уставшей?»</figcaption></figure>
+      <figure><video src="vid/ad_gt_2.mp4" poster="img/poster_ad_gt_2.jpg" controls muted loop playsinline preload="none"></video><figcaption class="q"><b>Хук 2 — текстура.</b> Макро, ASMR-подача</figcaption></figure>
+      <figure><video src="vid/ad_gt_3.mp4" poster="img/poster_ad_gt_3.jpg" controls muted loop playsinline preload="none"></video><figcaption class="q"><b>Хук 3 — рутина.</b> POV «мой уход за 30 секунд»</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="fur">
+    <div class="head">
+      <div class="txt">
+        <span class="num">08 — Верхняя одежда · street-съёмка</span>
+        <h2>Эко-шуба на AI-модели Саше: ночной город и вспышка</h2>
+        <dl class="facts">
+          <dt>Задача</dt><dd>Снять яркую салатовую эко-шубу с WB в модном молодёжном стиле — как съёмки fashion-блогеров, а не каталог.</dd>
+          <dt>Сделала</dt><dd>6 кадров на модели Саше: улица с кофе, портрет в меху, ночной киоск, детали подкладки, переход с граффити, смех под снегом. Цвет, длина ворса, укороченная длина и атласная подкладка сверены с фото товара.</dd>
+          <dt>Срок</dt><dd>Серия — 1 день</dd>
+          <dt>Формат</dt><dd>Демо-кейс на реальном товаре с WB, не заказ бренда</dd>
+        </dl>
+      </div>
+      <figure class="src">
+        <img src="img/sh_src.jpg" alt="Исходное фото товара: салатовая эко-шуба, кадр без лица" loading="lazy">
+        <figcaption class="cap">Товар: фото с карточки WB</figcaption>
+      </figure>
+    </div>
+    <div class="grid g3 r23">
+      <figure><img src="img/sh_1.jpg" alt="Саша в салатовой шубе идёт по ночной улице с кофе" loading="lazy"></figure>
+      <figure><img src="img/sh_2.jpg" alt="Портрет: мех у лица, снежинки во вспышке" loading="lazy"></figure>
+      <figure><img src="img/sh_3.jpg" alt="Сидит на бордюре у ночного киоска" loading="lazy"></figure>
+      <figure><img src="img/sh_4.jpg" alt="Распахнутая шуба: мех и атласная подкладка" loading="lazy"></figure>
+      <figure><img src="img/sh_5.jpg" alt="Оглядывается в подземном переходе с граффити" loading="lazy"></figure>
+      <figure><img src="img/sh_6.jpg" alt="Смеётся под снегопадом" loading="lazy"></figure>
+    </div>
+  </section>
+
   <section id="men">
     <div class="head">
       <div class="txt">
-        <span class="num">05 — Мужская одежда · фото и инфографика</span>
+        <span class="num">09 — Мужская одежда · фото и инфографика</span>
         <h2>Джемпер-поло: из раскладки продавца — съёмка с моделью</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Из раскладки продавца на белом сделать съёмку с моделью и инфографику.</dd>
@@ -408,7 +525,7 @@ main figure img{cursor:zoom-in}
   <section id="sasha">
     <div class="head">
       <div class="txt">
-        <span class="num">06 — AI-персонаж · Reels</span>
+        <span class="num">10 — AI-персонаж · Reels</span>
         <h2>Саша: AI-блогер, которая переехала из Москвы на конюшню</h2>
         <dl class="facts">
           <dt>Задача</dt><dd>Запустить AI-блогера в Instagram с нуля и набрать просмотры без рекламы.</dd>
@@ -431,7 +548,7 @@ main figure img{cursor:zoom-in}
   <section id="models">
     <div class="head">
       <div class="txt">
-        <span class="num">07 — Мои AI-модели</span>
+        <span class="num">11 — Мои AI-модели</span>
         <h2>Одно лицо во всех кадрах — модель можно закрепить за брендом</h2>
         <p>Каждую модель держу по эталону лица: в любой съёмке, позе и свете это один и тот же человек. Модель может стать лицом бренда — в карточках, на сайте и в соцсетях.</p>
       </div>
@@ -455,7 +572,7 @@ main figure img{cursor:zoom-in}
   <section id="about">
     <div class="head">
       <div class="txt">
-        <span class="num">08 — Услуги и как работаю</span>
+        <span class="num">12 — Услуги, цены и как работаю</span>
         <h2>Что делаю</h2>
       </div>
     </div>
@@ -468,6 +585,14 @@ main figure img{cursor:zoom-in}
       <li><b>Контент для соцсетей</b><span>фото и короткие видео для ленты и Reels бренда</span></li>
       <li><b>AI-персонаж и Reels</b><span>создание и ведение персонажа, интеграция товара</span></li>
     </ul>
+    <span class="num sub">Пакеты</span>
+    <div class="packs">
+      <div><b>Знакомство</b><i>3 900 ₽</i><span>Обложка карточки и 3 фото товара на AI-модели. Чтобы посмотреть, как это будет выглядеть на вашем товаре.</span></div>
+      <div><b>Карточка БАДа или косметики</b><i>6 900 ₽</i><span>Обложка, 2 предметных кадра в сцене и 5 слайдов: состав, польза, приём, для кого, качество. Без модели.</span></div>
+      <div><b>Карточка под ключ</b><i>8 900 ₽</i><span>Обложка, 4 фото на модели, 4 слайда инфографики и видео для карточки. 2–3 дня.</span></div>
+      <div><b>Контент на месяц</b><i>от 25 000 ₽</i><span>4 Reels и 10 фото на одной AI-модели. Расширенный: своя модель бренда, 8 Reels, 20 фото — 49 000 ₽.</span></div>
+    </div>
+    <p class="prices">Отдельно: кадр на AI-модели — 800 ₽ · обложка — 2 500 ₽ · слайд инфографики — 600 ₽ · видео для карточки — 3 000 ₽ · AI-Reels 15–30 с — 6 000 ₽ · AI-модель бренда — 3 000 ₽. Генерации включены, 2 круга правок.</p>
     <span class="num sub">Как работаю</span>
     <ol class="steps">
       <li><b>Присылаете фото товара</b><span>Можно с телефона или раскладку. Плюс пожелания: стиль, модель, референсы конкурентов.</span></li>
